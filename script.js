@@ -86,8 +86,10 @@ document.querySelectorAll(".project-card, .stat-card, .skill-category, .timeline
   observer.observe(el);
 });
 
+// Reveal elements already in viewport on load
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".project-card, .stat-card, .skill-category, .timeline-item").forEach((el) => {
     el.classList.add("revealed");
   });
 });
+

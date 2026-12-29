@@ -635,6 +635,11 @@ img {
   opacity: 0.6;
 }
 
+.revealed {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
 /* ===== Responsive ===== */
 @media (max-width: 768px) {
   .nav-toggle {
