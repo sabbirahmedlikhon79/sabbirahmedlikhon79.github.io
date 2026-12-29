@@ -79,7 +79,7 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, observerOptions);
 
-document.querySelectorAll(".project-card, .stat-card, .skill-category, .timeline-item").forEach((el) => {
+document.querySelectorAll(".project-card, .stat-card, .skill-category, .timeline-item, .cert-card").forEach((el) => {
   el.style.opacity = "0";
   el.style.transform = "translateY(20px)";
   el.style.transition = "opacity 0.6s ease, transform 0.6s ease";
@@ -88,7 +88,7 @@ document.querySelectorAll(".project-card, .stat-card, .skill-category, .timeline
 
 // Reveal elements already in viewport on load
 document.addEventListener("DOMContentLoaded", () => {
-  document.querySelectorAll(".project-card, .stat-card, .skill-category, .timeline-item").forEach((el) => {
+  document.querySelectorAll(".project-card, .stat-card, .skill-category, .timeline-item, .cert-card").forEach((el) => {
     el.classList.add("revealed");
   });
 });
